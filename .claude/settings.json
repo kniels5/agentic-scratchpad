@@ -1,0 +1,11 @@
+{
+  "$schema": "https://claude.ai/schemas/claude-settings.json",
+  "hooks": {
+    "preCommit": [],
+    "postFileEdit": []
+  },
+  "permissions": {
+    "allow": [],
+    "deny": []
+  }
+}
