@@ -1,0 +1,29 @@
+# Personal Claude Code Preferences
+
+Copy this file to `CLAUDE.local.md` to use it (already in .gitignore).
+
+## My Preferences
+
+<!-- Personal coding style preferences -->
+- I prefer [tabs/spaces] with [2/4] space indentation
+- I like [verbose/concise] commit messages
+- I prefer [functional/OOP] style when possible
+
+## My Environment
+
+<!-- Environment-specific notes -->
+- My local dev server runs on port: 3000
+- I use [VS Code/Neovim/etc.] as my editor
+- My OS is [macOS/Linux/Windows]
+
+## Shortcuts
+
+<!-- Personal shortcuts or aliases -->
+- When I say "deploy", I mean run the staging deployment
+- When I say "test it", run the full test suite
+
+## Current Focus
+
+<!-- What you're currently working on -->
+- Currently working on: [feature/bug/refactor]
+- Priority: [high/medium/low]
